@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.shape.Rectangle?>
+
+<VBox xmlns="http://javafx.com/javafx" xmlns:fx="http://javafx.com/fxml"
+      fx:controller="edu.fsc.color.ColorController"
+      spacing="10">
+  <padding><Insets top="20" right="20" bottom="20" left="20"/></padding>
+
+  <children>
+    <HBox spacing="10">
+      <Label text="Red"/>
+      <Slider fx:id="redSlider" min="0" max="255" value="128"
+              showTickMarks="true" showTickLabels="true" blockIncrement="1"/>
+      <TextField fx:id="redField" prefWidth="60"/>
+    </HBox>
+
+    <HBox spacing="10">
+      <Label text="Green"/>
+      <Slider fx:id="greenSlider" min="0" max="255" value="128"
+              showTickMarks="true" showTickLabels="true" blockIncrement="1"/>
+      <TextField fx:id="greenField" prefWidth="60"/>
+    </HBox>
+
+    <HBox spacing="10">
+      <Label text="Blue"/>
+      <Slider fx:id="blueSlider" min="0" max="255" value="128"
+              showTickMarks="true" showTickLabels="true" blockIncrement="1"/>
+      <TextField fx:id="blueField" prefWidth="60"/>
+    </HBox>
+
+    <Rectangle fx:id="previewRect" width="260" height="140" stroke="BLACK"/>
+  </children>
+</VBox>
